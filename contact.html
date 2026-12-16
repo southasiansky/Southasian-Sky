@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Karki Associates – Professional Services in Legal, Tax & Corporate Advisory | Pokhara & Kathmandu</title>
+    <title>Karki Associates - Contact</title>
     <meta name="description" content="Contact Karki Associates for legal advocacy, litigation, consultancy, tax advisory, legal auditing, corporate advisory, and LPO services. Offices in Pokhara and Kathmandu. Phone, email, and office addresses.">
     <meta name="keywords" content="contact lawyer Nepal, law firm Pokhara, Kathmandu legal office, advocate contact, Karki Associates, legal services Nepal, tax advisory, corporate advisory, legal audit">
     <meta name="author" content="Karki Associates Private Limited">
@@ -222,6 +222,71 @@
             text-decoration: underline;
             color: #000;
         }
+
+        /* Contact form styles */
+        .contact-form {
+            margin: 2rem 0 1.5rem 0;
+        }
+        .contact-form label {
+            display: block;
+            margin-top: 1rem;
+            font-weight: 500;
+        }
+        .contact-form input[type="text"],
+        .contact-form input[type="tel"],
+        .contact-form input[type="email"],
+        .contact-form select,
+        .contact-form textarea {
+            width: 100%;
+            padding: 0.6rem;
+            font-size: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: inherit;
+            margin-top: 0.3rem;
+        }
+        .contact-form textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        .contact-form .checkbox-label {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+            font-weight: normal;
+            margin-top: 1.2rem;
+        }
+        .contact-form .checkbox-label input[type="checkbox"] {
+            width: auto;
+            margin-top: 0.35rem;
+            flex-shrink: 0;
+        }
+        .contact-form button {
+            margin-top: 1.2rem;
+            background: #000;
+            color: #fff;
+            border: none;
+            padding: 0.8rem 2rem;
+            border-radius: 40px;
+            font-size: 1rem;
+            cursor: pointer;
+            font-weight: 500;
+        }
+        .contact-form button:hover {
+            background: #333;
+        }
+        .form-note {
+            font-size: 0.9rem;
+            margin-top: 1rem;
+            margin-bottom: 2rem;
+            color: #444;
+            text-align: justify;
+        }
+        .form-note a {
+            color: #000;
+            text-decoration: underline;
+        }
+
         footer {
             background: #fff;
             color: #000;
@@ -369,44 +434,135 @@
 <main class="container">
     <div id="en-content">
         <h1>Contact Us</h1>
+        <p>Have a legal question, a court matter or a document that needs attention? Reach out. We will tell you clearly what we can do, what it will cost and how long it may take.</p>
+
+        <form id="contactFormEn" class="contact-form" onsubmit="sendMessage(event)">
+            <label for="en-name">Name *</label>
+            <input type="text" id="en-name" name="name" required>
+
+            <label for="en-mobile">Mobile Number *</label>
+            <input type="tel" id="en-mobile" name="mobile" required>
+
+            <label for="en-email">Email Address *</label>
+            <input type="email" id="en-email" name="email" required>
+
+            <label for="en-subject">Subject *</label>
+            <select id="en-subject" name="subject" required>
+                <option value="">-- Select a service --</option>
+                <option>Legal Advocacy and Litigation</option>
+                <option>Legal Consultancy and Advisory</option>
+                <option>Management Consultancy</option>
+                <option>Legal Research and Development</option>
+                <option>Tax Consultancy and Advisory</option>
+                <option>Legal Auditing and Compliance</option>
+                <option>Personal Legal Services, Documentation and Conveyancing</option>
+                <option>Corporate and Commercial Advisory</option>
+                <option>Legal Process Outsourcing and Support for Law Firms</option>
+                <option>Other</option>
+            </select>
+
+            <label for="en-message">Message *</label>
+            <textarea id="en-message" name="message" required></textarea>
+
+            <label class="checkbox-label">
+                <input type="checkbox" required>
+                I agree that Karki Associates may use the details I have provided to respond to this enquiry.
+            </label>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <p class="form-note">
+            This form opens your email application with the details already filled in. If it does not open, please write to us directly at
+            <a href="mailto:contact@karkiassociates.com.np">contact@karkiassociates.com.np</a>.
+            Please do not send confidential, privileged, or sensitive personal information through this form.
+        </p>
+
         <div class="contact-info">
-            <p><strong>Registered Office</strong><br>
+            <p><strong>Registered Address</strong><br>
             Karki Associates Private Limited<br>
             Rastra Bank Chowk<br>
             Pokhara Metropolitan City, Ward No. 7<br>
             Kaski District, Gandaki Province, Nepal</p>
-            <p><strong>Branch Office</strong><br>
+
+            <p><strong>Kathamandu Address</strong><br>
             Karki Associates Private Limited<br>
             Bagbazar<br>
             Kathmandu Metropolitan City, Ward No. 28<br>
             Kathmandu District, Bagmati Province, Nepal</p>
-            <p><strong>Phone</strong><br>
+
+            <p><strong>Mobile Phone</strong><br>
             <a href="tel:+9779851068714">+977‑9851068714</a></p>
-            <p><strong>Official Email</strong><br>
+
+            <p><strong>Email</strong><br>
             <a href="mailto:contact@karkiassociates.com.np" class="direct-email">contact@karkiassociates.com.np</a></p>
-            <p><strong>Advocate Email</strong><br>
-            <a href="mailto:anil@karkiassociates.com.np" class="direct-email">anil@karkiassociates.com.np</a></p>
         </div>
     </div>
+
     <div id="np-content" style="display:none;">
-        <h1>सम्पर्क गर्नुहोस्</h1>
+        <h1>हामीलाई सम्पर्क गर्नुहोस्</h1>
+        <p>के तपाईंसँग कानुनी प्रश्न छ, अदालतसम्बन्धी कुनै विषय छ, वा कुनै कागजात छ जसमा ध्यान दिनुपर्ने आवश्यकता छ? हामीलाई सम्पर्क गर्नुहोस्। हामी तपाईंलाई स्पष्ट रूपमा बताउनेछौं कि हामी के गर्न सक्छौं, यसमा कति खर्च लाग्छ र कति समय लाग्न सक्छ।</p>
+
+        <form id="contactFormNp" class="contact-form" onsubmit="sendMessage(event)">
+            <label for="np-name">नाम *</label>
+            <input type="text" id="np-name" name="name" required>
+
+            <label for="np-mobile">मोबाइल नम्बर *</label>
+            <input type="tel" id="np-mobile" name="mobile" required>
+
+            <label for="np-email">इमेल ठेगाना *</label>
+            <input type="email" id="np-email" name="email" required>
+
+            <label for="np-subject">विषय *</label>
+            <select id="np-subject" name="subject" required>
+                <option value="">-- सेवा छान्नुहोस् --</option>
+                <option>कानूनी वकालत र मुद्दा मामिला</option>
+                <option>कानूनी परामर्श र सल्लाहकार</option>
+                <option>व्यवस्थापन परामर्श</option>
+                <option>कानुनी अनुसन्धान र विकास</option>
+                <option>कर परामर्श र सल्लाहकार</option>
+                <option>कानुनी लेखापरीक्षण र अनुपालन</option>
+                <option>व्यक्तिगत कानुनी सेवाहरू, कागजात र कन्भेन्सिङ</option>
+                <option>कर्पोरेट र व्यावसायिक सल्लाहकार</option>
+                <option>कानूनी प्रक्रिया आउटसोर्सिङ र कानून फर्महरूको लागि समर्थन</option>
+                <option>अन्य</option>
+            </select>
+
+            <label for="np-message">सन्देश *</label>
+            <textarea id="np-message" name="message" required></textarea>
+
+            <label class="checkbox-label">
+                <input type="checkbox" required>
+                म सहमत छु कि कार्की एसोसिएट्सले यो सोधपुछको जवाफ दिन मैले प्रदान गरेको विवरण प्रयोग गर्न सक्छ।
+            </label>
+
+            <button type="submit">सन्देश पठाउनुहोस्</button>
+        </form>
+
+        <p class="form-note">
+            यो फारमले तपाईंको इमेल अनुप्रयोग खोल्छ जसमा विवरणहरू पहिले नै भरिएका हुन्छन्। यदि यो खुल्दैन भने, कृपया हामीलाई सिधै
+            <a href="mailto:contact@karkiassociates.com.np">contact@karkiassociates.com.np</a> मा लेख्नुहोस्।
+            कृपया यो फारम मार्फत गोप्य, विशेषाधिकार प्राप्त, वा संवेदनशील व्यक्तिगत जानकारी नपठाउनुहोस्।
+        </p>
+
         <div class="contact-info">
-            <p><strong>रजिस्टर्ड कार्यालय</strong><br>
+            <p><strong>रजिस्टर्ड ठेगाना</strong><br>
             कार्की एसोसिएट्स प्राइभेट लिमिटेड<br>
             राष्ट्र बैंक चोक<br>
             पोखरा महानगरपालिका, वडा नं. ७<br>
             कास्की जिल्ला, गण्डकी प्रदेश, नेपाल</p>
-            <p><strong>शाखा कार्यालय</strong><br>
+
+            <p><strong>काठमाडौं कार्यालय</strong><br>
             कार्की एसोसिएट्स प्राइभेट लिमिटेड<br>
             बागबजार<br>
             काठमाडौं महानगरपालिका, वडा नं. २८<br>
             काठमाडौं जिल्ला, बागमती प्रदेश, नेपाल</p>
-            <p><strong>फोन</strong><br>
+
+            <p><strong>मोबाइल फोन</strong><br>
             <a href="tel:+9779851068714">+977‑9851068714</a></p>
-            <p><strong>आधिकारिक इमेल</strong><br>
+
+            <p><strong>इमेल</strong><br>
             <a href="mailto:contact@karkiassociates.com.np" class="direct-email">contact@karkiassociates.com.np</a></p>
-            <p><strong>अधिवक्ताको इमेल</strong><br>
-            <a href="mailto:anil@karkiassociates.com.np" class="direct-email">anil@karkiassociates.com.np</a></p>
         </div>
     </div>
 </main>
@@ -463,6 +619,7 @@
   }
 }
 </script>
+
 <script>
     let currentLanguage = localStorage.getItem('selectedLanguage') || 'en';
     const navTranslations = {
@@ -564,6 +721,28 @@
         if (!consent && banner) setTimeout(() => banner.classList.add('show'), 500);
         if (acceptBtn) acceptBtn.addEventListener('click', () => { localStorage.setItem('cookieConsent', 'accepted'); banner.classList.remove('show'); });
     })();
+
+    // Contact form mailto handler
+    function sendMessage(e) {
+        e.preventDefault();
+        const form = e.target;
+        const name = form.querySelector('[name="name"]').value;
+        const mobile = form.querySelector('[name="mobile"]').value;
+        const email = form.querySelector('[name="email"]').value;
+        const subject = form.querySelector('[name="subject"]').value;
+        const message = form.querySelector('[name="message"]').value;
+
+        const mailtoSubject = encodeURIComponent('Enquiry: ' + subject);
+        const body = encodeURIComponent(
+            'Name: ' + name + '\n' +
+            'Mobile: ' + mobile + '\n' +
+            'Email: ' + email + '\n' +
+            'Subject: ' + subject + '\n\n' +
+            'Message:\n' + message
+        );
+
+        window.location.href = 'mailto:contact@karkiassociates.com.np?subject=' + mailtoSubject + '&body=' + body;
+    }
 </script>
 </body>
 </html>
