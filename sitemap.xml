@@ -76,4 +76,136 @@
         <priority>0.30</priority>
     </url>
 
+    <!-- ============================================== -->
+    <!-- BLOG POSTS                                     -->
+    <!-- ============================================== -->
+
+    <!-- BLOG POST 1 -->
+    <url>
+        <loc>https://karkiassociates.com.np/understanding-your-rights-a-guide-to-civil-litigation-in-nepal.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.65</priority>
+    </url>
+
+    <!-- BLOG POST 2 -->
+    <url>
+        <loc>https://karkiassociates.com.np/criminal-defence-in-nepal-what-to-do-when-you-are-charged.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.65</priority>
+    </url>
+
+    <!-- BLOG POST 3 -->
+    <url>
+        <loc>https://karkiassociates.com.np/navigating-regulatory-compliance-a-checklist-for-nepali-businesses.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.65</priority>
+    </url>
+
+    <!-- BLOG POST 4 -->
+    <url>
+        <loc>https://karkiassociates.com.np/understanding-contract-law-in-nepal-key-clauses-every-business-should-know.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.65</priority>
+    </url>
+
+    <!-- BLOG POST 5 -->
+    <url>
+        <loc>https://karkiassociates.com.np/corporate-governance-best-practices-for-nepali-companies.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.65</priority>
+    </url>
+
+    <!-- BLOG POST 6 -->
+    <url>
+        <loc>https://karkiassociates.com.np/risk-management-strategies-for-small-and-medium-enterprises-in-nepal.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.65</priority>
+    </url>
+
+    <!-- BLOG POST 7 -->
+    <url>
+        <loc>https://karkiassociates.com.np/nepals-evolving-legal-landscape-key-legislative-changes-in-2025-2026.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.65</priority>
+    </url>
+
+    <!-- BLOG POST 8 -->
+    <url>
+        <loc>https://karkiassociates.com.np/nepals-new-tax-regime-what-the-2083-84-budget-means-for-you.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.65</priority>
+    </url>
+
+    <!-- BLOG POST 9 -->
+    <url>
+        <loc>https://karkiassociates.com.np/a-guide-to-tax-compliance-for-nepali-businesses.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.65</priority>
+    </url>
+
+    <!-- BLOG POST 10 -->
+    <url>
+        <loc>https://karkiassociates.com.np/why-your-business-needs-a-legal-audit-a-step-by-step-guide.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.65</priority>
+    </url>
+
+    <!-- BLOG POST 11 -->
+    <url>
+        <loc>https://karkiassociates.com.np/anti-money-laundering-compliance-for-nepali-businesses.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.65</priority>
+    </url>
+
+    <!-- BLOG POST 12 -->
+    <url>
+        <loc>https://karkiassociates.com.np/property-transactions-in-nepal-a-legal-guide-for-buyers-and-sellers.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.65</priority>
+    </url>
+
+    <!-- BLOG POST 13 -->
+    <url>
+        <loc>https://karkiassociates.com.np/estate-planning-in-nepal-wills-succession-and-inheritance.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.65</priority>
+    </url>
+
+    <!-- BLOG POST 14 -->
+    <url>
+        <loc>https://karkiassociates.com.np/starting-a-business-in-nepal-a-legal-checklist.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.65</priority>
+    </url>
+
+    <!-- BLOG POST 15 -->
+    <url>
+        <loc>https://karkiassociates.com.np/foreign-investment-in-nepal-legal-framework-and-compliance.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.65</priority>
+    </url>
+
+    <!-- BLOG POST 16 -->
+    <url>
+        <loc>https://karkiassociates.com.np/legal-process-outsourcing-a-strategic-advantage-for-law-firms.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.65</priority>
+    </url>
+
 </urlset>
