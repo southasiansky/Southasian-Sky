@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigating Regulatory Compliance: A Checklist for Nepali Businesses – Karki Associates Blog</title>
+    <meta name="description" content="Regulatory compliance is essential for every business operating in Nepal. Failure to comply with applicable laws and regulations can result in penalties, fines,">
+    <meta name="keywords" content="legal blog Nepal, litigation guide, tax compliance Nepal, corporate advisory, property law, employment law, AML compliance, legal articles">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://karkiassociates.com.np/navigating-regulatory-compliance-a-checklist-for-nepali-businesses.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://karkiassociates.com.np/navigating-regulatory-compliance-a-checklist-for-nepali-businesses.html">
+    <meta property="og:title" content="Navigating Regulatory Compliance: A Checklist for Nepali Businesses – Karki Associates Blog">
+    <meta property="og:description" content="Regulatory compliance is essential for every business operating in Nepal. Failure to comply with applicable laws and regulations can result in penalties, fines,">
+    <meta property="og:image" content="https://karkiassociates.com.np/images/logo.png">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://karkiassociates.com.np/navigating-regulatory-compliance-a-checklist-for-nepali-businesses.html">
+    <meta property="twitter:title" content="Navigating Regulatory Compliance: A Checklist for Nepali Businesses – Karki Associates Blog">
+    <meta property="twitter:description" content="Regulatory compliance is essential for every business operating in Nepal. Failure to comply with applicable laws and regulations can result in penalties, fines,">
+    <meta property="twitter:image" content="https://karkiassociates.com.np/images/logo.png">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Arial', sans-serif;
+            font-size: 1.125rem;
+            line-height: 1.8;
+            color: #111;
+            background: #fff;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        @media (min-width: 769px) {
+            .container {
+                padding: 0 48px;
+            }
+        }
+        header {
+            background: #fff;
+            color: #000;
+            position: sticky;
+            top: 0;
+            z-index: 102;
+            box-shadow: none;
+        }
+        .header-row {
+            padding: 0.8rem 0;
+        }
+        .desktop-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo a { display: block; transition: opacity 0.2s; }
+        .logo a:hover { opacity: 0.85; }
+        .logo img { max-height: 95px; width: auto; display: block; }
+        @media (min-width: 769px) {
+            .logo {
+                margin-left: 30px;
+            }
+            .lang-switch {
+                margin-right: 30px;
+            }
+        }
+        .lang-switch {
+            background: #fff;
+            color: #000;
+            border: 1px solid #333;
+            padding: 0.3rem 0.8rem;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 0.9rem;
+            font-family: 'Arial', sans-serif;
+            transition: all 0.2s;
+        }
+        .lang-switch:hover { background: #000; color: #fff; border-color: #000; }
+        .mobile-header {
+            display: none;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+        .hamburger {
+            background: none;
+            border: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: #000;
+            padding: 0;
+            transition: all 0.3s ease;
+            width: 40px;
+            text-align: center;
+        }
+        .hamburger.open {
+            transform: rotate(90deg);
+        }
+        .mobile-right {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        @media (max-width: 768px) {
+            .desktop-header { display: none; }
+            .mobile-header { display: flex; }
+            .logo img { max-height: 60px; }
+            body { font-size: 1rem; line-height: 1.6; }
+            .container { padding: 0 16px; }
+            .logo { margin-left: 10px; }
+            .mobile-right { margin-right: 7px; }
+            .header-row { padding: 1rem 0; }
+        }
+        .nav-row {
+            background: #fff;
+            position: sticky;
+            z-index: 101;
+            transition: transform 0.3s ease, opacity 0.2s ease;
+        }
+        .nav-row.hidden {
+            transform: translateY(-100%);
+            opacity: 0;
+            pointer-events: none;
+        }
+        .desktop-nav ul {
+            display: flex;
+            list-style: none;
+            justify-content: flex-start;
+            gap: 2rem;
+            padding: 0.4rem 0;
+        }
+        .desktop-nav a {
+            color: #000;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.125rem;
+            transition: color 0.2s;
+        }
+        .desktop-nav a:hover { color: #444; text-decoration: underline; }
+        .mobile-slide-menu {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background-color: #fff;
+            z-index: 98;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow-y: auto;
+            padding: 1rem;
+            top: 80px;
+            height: calc(100vh - 80px);
+        }
+        .mobile-slide-menu a {
+            display: block;
+            color: #000;
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: 500;
+            padding: 0.8rem;
+            margin: 0.3rem 0;
+            transition: background 0.2s;
+            width: 100%;
+        }
+        .mobile-slide-menu a:hover {
+            background: #f5f5f5;
+        }
+        @media (max-width: 768px) {
+            .mobile-slide-menu a {
+                font-size: 1.2rem;
+                padding: 0.6rem;
+            }
+            .mobile-slide-menu {
+                top: 45px;
+                height: calc(100vh - 45px);
+            }
+            .nav-row {
+                display: none;
+            }
+        }
+        main {
+            background: #fff;
+            padding: 3rem 0 2.5rem 0;
+            margin: 0 auto;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            text-align: left;
+        }
+        p {
+            text-align: justify;
+            margin-bottom: 1rem;
+        }
+        h1 {
+            color: #000;
+            margin-top: 1rem;
+            margin-bottom: 1.5rem;
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+        h2 {
+            font-size: 1.5rem;
+            margin-top: 1.8rem;
+            margin-bottom: 0.8rem;
+            font-weight: 600;
+        }
+        h3 {
+            font-size: 1.2rem;
+            margin-top: 1.2rem;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+        .blog-post {
+            margin-bottom: 2.5rem;
+            padding-bottom: 2rem;
+            border-bottom: 2px solid #eee;
+        }
+        .post-title {
+            margin-bottom: 0.5rem;
+        }
+        .post-title a {
+            color: #000;
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: 700;
+            transition: color 0.2s;
+            display: inline-block;
+            cursor: pointer;
+        }
+        .post-title a:hover {
+            color: #1a3e6f;
+            text-decoration: underline;
+        }
+        .post-summary {
+            line-height: 1.8;
+            color: #333;
+            margin-top: 0.3rem;
+        }
+        .post-summary p {
+            margin-bottom: 0.5rem;
+        }
+        .full-content {
+            display: none;
+            margin-top: 0.8rem;
+            padding-top: 0.5rem;
+            line-height: 1.9;
+            color: #222;
+        }
+        .full-content.show {
+            display: block;
+        }
+        .full-content h2 {
+            font-size: 1.4rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.6rem;
+        }
+        .full-content h3 {
+            font-size: 1.15rem;
+            margin-top: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+        .full-content p {
+            margin-bottom: 0.9rem;
+            text-align: justify;
+        }
+        .full-content .closing-text {
+            margin-top: 1.5rem;
+            padding-top: 1rem;
+            border-top: 1px solid #eee;
+            font-weight: 500;
+            color: #1a3e6f;
+        }
+        footer {
+            background: #fff;
+            color: #000;
+            text-align: center;
+            padding: 1.2rem 0;
+        }
+        footer a {
+            color: #000;
+            text-decoration: none;
+            margin: 0 0.4rem;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: opacity 0.2s;
+        }
+        footer a:hover { text-decoration: underline; opacity: 0.8; }
+        .footer-policy { margin-bottom: 0.5rem; word-spacing: normal; }
+        .footer-copyright {
+            margin: 0.3rem 0;
+            font-size: 1rem;
+            font-weight: 500;
+        }
+        @media (max-width: 768px) {
+            main {
+                padding: 2rem 0 1.5rem 0;
+            }
+            h1 { font-size: 1.6rem; margin-top: 0.5rem; }
+            .post-title a { font-size: 1.2rem; }
+            .footer-copyright { font-size: 1rem; }
+        }
+        @media (prefers-color-scheme: dark) {
+            header,
+            .nav-row,
+            .mobile-slide-menu {
+                background: #ffffff !important;
+            }
+            .logo img {
+                background: #ffffff;
+                padding: 4px 8px;
+                border-radius: 6px;
+                display: inline-block;
+                box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+            }
+        }
+        .cookie-consent {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: #1a3e6f;
+            color: #fff;
+            padding: 1rem;
+            z-index: 1000;
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+            transform: translateY(100%);
+            transition: transform 0.3s ease-in-out;
+        }
+        .cookie-consent.show {
+            transform: translateY(0);
+        }
+        .cookie-consent-inner {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            padding: 0 48px;
+        }
+        .cookie-consent p {
+            margin: 0;
+            font-size: 0.9rem;
+            flex: 1;
+            color: #fff;
+        }
+        .cookie-consent a {
+            color: #ffd966;
+            text-decoration: underline;
+        }
+        .cookie-consent a:hover {
+            color: #fff;
+        }
+        .cookie-accept {
+            background: #ffd966;
+            border: none;
+            color: #1a3e6f;
+            padding: 0.4rem 1rem;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+        .cookie-accept:hover {
+            background: #ffc107;
+        }
+        @media (max-width: 768px) {
+            .cookie-consent-inner {
+                flex-direction: column;
+                text-align: center;
+                padding: 0 16px;
+            }
+        }
+        .scroll-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: #1a3e6f;
+            color: #fff;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 1.5rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            transition: opacity 0.3s;
+            opacity: 0.7;
+            z-index: 999;
+        }
+        .scroll-top:hover {
+            opacity: 1;
+            color: #fff;
+        }
+        @media (max-width: 768px) {
+            .scroll-top {
+                bottom: 1rem;
+                right: 1rem;
+                width: 40px;
+                height: 40px;
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+    <style>
+      .post-page .full-content { display: block; }
+      .back-link { display: inline-block; margin: 0 0 1.5rem 0; color: #1a3e6f; text-decoration: none; font-weight: 600; }
+      .back-link:hover { text-decoration: underline; }
+    </style>
+  </head>
+<body>
+<header>
+    <div class="container header-row">
+        <div class="desktop-header">
+            <div class="logo"><a href="index.html"><img src="images/logo.png" alt="Karki Associates Logo"></a></div>
+            <button id="langToggleDesktop" class="lang-switch">ने</button>
+        </div>
+        <div class="mobile-header">
+            <div class="logo"><a href="index.html"><img src="images/logo.png" alt="Karki Associates Logo"></a></div>
+            <div class="mobile-right">
+                <button id="langToggleMobile" class="lang-switch">ने</button>
+                <button class="hamburger" id="hamburgerBtn">☰</button>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="nav-row" id="navRow">
+    <div class="container">
+        <div class="desktop-nav">
+            <ul id="navMenuDesktop">
+                <li><a href="index.html" data-key="home">Home</a></li>
+                <li><a href="about.html" data-key="about">About</a></li>
+                <li><a href="advocate.html" data-key="advocate">Advocate</a></li>
+                <li><a href="service.html" data-key="services">Services</a></li>
+                <li><a href="blog.html" data-key="blog">Blog</a></li>
+                <li><a href="contact.html" data-key="contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div id="mobileSlideMenu" class="mobile-slide-menu">
+    <a href="index.html" data-key="home">Home</a>
+    <a href="about.html" data-key="about">About</a>
+    <a href="advocate.html" data-key="advocate">Advocate</a>
+    <a href="service.html" data-key="services">Services</a>
+    <a href="blog.html" data-key="blog">Blog</a>
+    <a href="contact.html" data-key="contact">Contact</a>
+</div>
+
+
+<main class="container post-page">
+  <a class="back-link" href="blog.html">← Back to Legal Insights</a>
+  <div id="en-content">
+    <article class="blog-post" id="post3">
+  <div class="post-title"><a href="navigating-regulatory-compliance-a-checklist-for-nepali-businesses.html">Navigating Regulatory Compliance: A Checklist for Nepali Businesses</a></div>
+  <div class="post-summary"><p>Regulatory compliance is essential for every business operating in Nepal. Failure to comply with applicable laws and regulations can result in penalties, fines, legal disputes, and reputational damage. This comprehensive guide provides a practical compliance checklist for businesses of all sizes operating in Nepal, covering corporate registration, tax compliance, labour law, sectoral licensing, and other regulatory requirements. Every business must be registered with the Office of the Company Registrar under the Companies Act, 2006, with an appropriate structure such as a private limited company, public limited company, sole proprietorship, or partnership. A Permanent Account Number (PAN) must be obtained from the Inland Revenue Department, and if annual turnover exceeds the prescribed threshold, Value Added Tax (VAT) registration is mandatory. A business license must also be obtained from the local municipality or relevant authority based on the business activity. This guide walks you through each compliance area, helping you stay on the right side of the law and avoid costly penalties.</p></div>
+  <div class="full-content show"><p>Regulatory compliance is essential for every business operating in Nepal. Failure to comply with applicable laws and regulations can result in penalties, fines, legal disputes, and reputational damage. This comprehensive guide provides a practical compliance checklist for businesses of all sizes operating in Nepal, covering corporate registration, tax compliance, labour law, sectoral licensing, and other regulatory requirements. Every business must be registered with the Office of the Company Registrar under the Companies Act, 2006, with an appropriate structure such as a private limited company, public limited company, sole proprietorship, or partnership. A Permanent Account Number (PAN) must be obtained from the Inland Revenue Department, and if annual turnover exceeds the prescribed threshold (currently NPR 5 million), Value Added Tax (VAT) registration is mandatory. A business license must also be obtained from the local municipality or relevant authority based on the business activity. These initial steps lay the foundation for legal operation, and failure to complete them can lead to significant penalties and legal issues down the line.</p>
+
+                <p>Tax compliance is a critical area for all businesses. All businesses must file annual income tax returns, with tax rates varying depending on business type and income. VAT-registered businesses must file periodic VAT returns and pay VAT to the government. Businesses must also deduct Tax Deducted at Source (TDS) on payments such as salaries, rent, and professional fees, and remit it to the government. Accurate financial records, invoices, receipts, and accounting books must be maintained for at least five years. Labour law compliance is equally important, requiring written employment contracts for all employees under the Labour Act, 2017, payment of at least the government-prescribed minimum wage, registration of employees with the Social Security Fund (SSF), compliance with working hours and overtime provisions, provision of a safe working environment, and adherence to proper termination procedures. Many businesses overlook the importance of written contracts and proper termination processes, which can lead to costly disputes and claims. Ensuring compliance with labour laws not only protects your employees but also safeguards your business from legal action and reputational harm.</p>
+
+                <p>Depending on the business activity, sector-specific licenses and approvals may be required from regulatory authorities. Financial institutions require Nepal Rastra Bank approval, insurance companies need Insurance Board approval, telecommunications services require Nepal Telecommunications Authority approval, educational institutions need Ministry of Education approval, healthcare providers require Ministry of Health approval, tourism and hospitality businesses need Ministry of Culture, Tourism and Civil Aviation approval, and mining and extraction businesses require Ministry of Industry, Commerce and Supplies approval. These licenses ensure that businesses meet the specific standards and regulations of their industry, protecting consumers and the public interest. Annual filings and reporting obligations include holding Annual General Meetings (AGMs) within prescribed timelines, preparing and filing annual financial statements with the Office of the Company Registrar, having financial statements audited by a qualified auditor, and filing compliance certificates with relevant authorities. These obligations ensure transparency and accountability, which are essential for maintaining the trust of investors, creditors, and the public.</p>
+
+                <p>With the enactment of the Individual Privacy Act, 2075 and the Information Technology Act, businesses must also comply with data protection obligations, including obtaining consent before collecting personal data, protecting personal data from unauthorised access and breaches, providing individuals with access to their data, and notifying the competent authority in the event of a data breach. This is especially important for businesses that handle customer data, such as e-commerce platforms, financial services, and healthcare providers. Under the Money Laundering Prevention Act, 2008, businesses in designated sectors must establish AML policies and procedures, including customer due diligence, suspicious transaction reporting, record keeping, and staff training. With Nepal on the FATF grey list, AML compliance has become even more critical for businesses. Failure to comply can lead to severe penalties, including fines and imprisonment. Common compliance pitfalls include failing to file returns on time, not updating registrations after changes, non-compliance with labour laws, ignoring sectoral licensing requirements, and poor record keeping. Regular compliance reviews can help identify and address these issues before they escalate, ensuring your business operates smoothly and within the law. At Karki Associates, we provide comprehensive compliance advisory services to help businesses navigate the complex regulatory landscape and maintain good standing.</p></div>
+</article>
+  </div>
+  <div id="np-content" style="display:none;">
+    <article class="blog-post" id="post3np">
+  <div class="post-title"><a href="navigating-regulatory-compliance-a-checklist-for-nepali-businesses.html">नेपाली व्यवसायका लागि नियामक अनुपालन चेकलिस्ट</a></div>
+  <div class="post-summary"><p>नेपालमा सञ्चालित प्रत्येक व्यवसायको लागि नियामक अनुपालन अनिवार्य छ। लागू कानून र नियमहरूको पालना गर्न असफल हुँदा जरिवाना, आर्थिक दण्ड, कानूनी विवाद, र प्रतिष्ठाको क्षति हुन सक्छ। यो व्यापक चेकलिस्टले नेपालमा सञ्चालित सबै आकारका व्यवसायहरूको लागि कर्पोरेट दर्ता, कर अनुपालन, श्रम कानून, क्षेत्रीय इजाजतपत्र, र अन्य नियामक आवश्यकताहरू समावेश गर्दछ। प्रत्येक व्यवसाय कम्पनी ऐन, २०६३ अन्तर्गत कम्पनी रजिस्ट्रारको कार्यालयमा दर्ता हुनुपर्छ, जसमा उपयुक्त संरचना जस्तै प्राइभेट लिमिटेड कम्पनी, सार्वजनिक लिमिटेड कम्पनी, एकल स्वामित्व, वा साझेदारी चयन गर्नुपर्छ। कर प्रयोजनका लागि स्थायी लेखा नम्बर (PAN) प्राप्त गर्नुपर्छ, र यदि वार्षिक कारोबार निर्धारित सीमा भन्दा बढी छ भने, मूल्य अभिवृद्धि कर (VAT) मा दर्ता अनिवार्य छ। आफ्नो व्यवसायिक गतिविधिको आधारमा स्थानीय नगरपालिका वा सान्दर्भिक अधिकारीबाट व्यापार इजाजतपत्र पनि प्राप्त गर्नुपर्छ। यस मार्गदर्शनले प्रत्येक अनुपालन क्षेत्रमा तपाईंलाई मार्गदर्शन गर्दछ, जसले तपाईंलाई कानूनको दायरामा रहन र महँगो दण्डबाट बच्न मद्दत गर्दछ।</p></div>
+  <div class="full-content show"><p>नेपालमा सञ्चालित प्रत्येक व्यवसायको लागि नियामक अनुपालन अनिवार्य छ। लागू कानून र नियमहरूको पालना गर्न असफल हुँदा जरिवाना, आर्थिक दण्ड, कानूनी विवाद, र प्रतिष्ठाको क्षति हुन सक्छ। यो व्यापक चेकलिस्टले नेपालमा सञ्चालित सबै आकारका व्यवसायहरूको लागि कर्पोरेट दर्ता, कर अनुपालन, श्रम कानून, क्षेत्रीय इजाजतपत्र, र अन्य नियामक आवश्यकताहरू समावेश गर्दछ। प्रत्येक व्यवसाय कम्पनी ऐन, २०६३ अन्तर्गत कम्पनी रजिस्ट्रारको कार्यालयमा दर्ता हुनुपर्छ, जसमा उपयुक्त संरचना जस्तै प्राइभेट लिमिटेड कम्पनी, सार्वजनिक लिमिटेड कम्पनी, एकल स्वामित्व, वा साझेदारी चयन गर्नुपर्छ। कर प्रयोजनका लागि आन्तरिक राजस्व विभागबाट स्थायी लेखा नम्बर (PAN) प्राप्त गर्नुपर्छ, र यदि वार्षिक कारोबार निर्धारित सीमा (हाल NPR ५० लाख) भन्दा बढी छ भने, मूल्य अभिवृद्धि कर (VAT) मा दर्ता अनिवार्य छ। आफ्नो व्यवसायिक गतिविधिको आधारमा स्थानीय नगरपालिका वा सान्दर्भिक अधिकारीबाट व्यापार इजाजतपत्र पनि प्राप्त गर्नुपर्छ। यी प्रारम्भिक कदमहरूले कानूनी सञ्चालनको जग राख्छन्, र तिनीहरू पूरा गर्न असफल हुँदा महत्वपूर्ण जरिवाना र कानूनी समस्याहरू निम्त्याउन सक्छ।</p>
+
+                <p>कर अनुपालन सबै व्यवसायको लागि महत्वपूर्ण क्षेत्र हो। सबै व्यवसायले वार्षिक आयकर विवरण दायर गर्नुपर्छ, कर दर व्यवसायको प्रकार र आयमा निर्भर गर्दछ। VAT-दर्ता भएका व्यवसायहरूले आवधिक VAT विवरण दायर गर्नुपर्छ र VAT सरकारलाई बुझाउनुपर्छ। व्यवसायहरूले तलब, भाडा, र व्यावसायिक शुल्क जस्ता भुक्तानीहरूमा स्रोतमा कर कट्टी (TDS) गर्नुपर्छ र सरकारलाई बुझाउनुपर्छ। कम्तीमा पाँच वर्षसम्म सही वित्तीय अभिलेख, इनभ्वाइस, रसिद, र लेखा पुस्तिका राख्नुपर्छ। श्रम कानून अनुपालन पनि उत्तिकै महत्वपूर्ण छ, जसमा श्रम ऐन, २०१७ अन्तर्गत सबै कर्मचारीहरूलाई लेखित रोजगार सम्झौता प्रदान गर्ने, सरकारले तोकेको न्यूनतम ज्याला भन्दा कम नदिने, कर्मचारीहरूलाई सामाजिक सुरक्षा कोष (SSF) मा दर्ता गर्ने, कार्य अवधि र ओभरटाइमको कानून पालना गर्ने, सुरक्षित कार्य वातावरण प्रदान गर्ने, र समाप्तिको लागि उचित प्रक्रिया पालना गर्ने समावेश छ। धेरै व्यवसायहरूले लेखित करार र उचित समाप्ति प्रक्रियाहरूको महत्वलाई बेवास्ता गर्छन्, जसले महँगो विवाद र दाबीहरू निम्त्याउन सक्छ। श्रम कानूनहरूको अनुपालनले तपाईंको कर्मचारीहरूको सुरक्षा मात्र गर्दैन, तर तपाईंको व्यवसायलाई कानूनी कारबाही र प्रतिष्ठाको क्षतिबाट पनि जोगाउँछ।</p>
+
+                <p>व्यवसायको गतिविधि अनुसार, नियामक निकायहरूबाट क्षेत्रीय इजाजतपत्र र स्वीकृतिहरू आवश्यक पर्न सक्छ। वित्तीय संस्थाहरूलाई नेपाल राष्ट्र बैंकको स्वीकृति, बीमा कम्पनीहरूलाई बीमा समितिको स्वीकृति, दूरसञ्चार सेवाहरूलाई नेपाल दूरसञ्चार प्राधिकरणको स्वीकृति, शैक्षिक संस्थाहरूलाई शिक्षा मन्त्रालयको स्वीकृति, स्वास्थ्य सेवा प्रदायकहरूलाई स्वास्थ्य मन्त्रालयको स्वीकृति, पर्यटन र आतिथ्य व्यवसायहरूलाई संस्कृति, पर्यटन तथा नागरिक उड्डयन मन्त्रालयको स्वीकृति, र खानी तथा उत्खनन व्यवसायहरूलाई उद्योग, वाणिज्य तथा आपूर्ति मन्त्रालयको स्वीकृति आवश्यक पर्न सक्छ। यी इजाजतपत्रहरूले व्यवसायहरूले आफ्नो उद्योगको विशिष्ट मापदण्ड र नियमहरू पूरा गर्छन्, जसले उपभोक्ता र सार्वजनिक हितको संरक्षण गर्दछ। वार्षिक फाइलिङ र रिपोर्टिङ दायित्वहरूमा निर्धारित समय सीमा भित्र वार्षिक साधारण सभा (AGM) गर्ने, कम्पनी रजिस्ट्रारको कार्यालयमा वार्षिक वित्तीय विवरण तयार र दायर गर्ने, कानूनले आवश्यक ठहराएमा योग्य लेखापरीक्षकद्वारा वित्तीय विवरणको लेखापरीक्षण गराउने, र सान्दर्भिक अधिकारीहरूमा अनुपालन प्रमाणपत्र दायर गर्ने समावेश छ। यी दायित्वहरूले पारदर्शिता र उत्तरदायित्व सुनिश्चित गर्दछन्, जुन लगानीकर्ता, ऋणदाता, र जनताको विश्वास कायम राख्नको लागि आवश्यक छ।</p>
+
+                <p>व्यक्तिगत गोपनीयता ऐन, २०७५ र सूचना प्रविधि ऐनको अधिनियमन पछि, व्यवसायहरूले डाटा संरक्षण दायित्वहरूको पालना गर्नुपर्छ, जसमा व्यक्तिगत डाटा सङ्कलन गर्नु अघि सहमति प्राप्त गर्ने, व्यक्तिगत डाटालाई अनधिकृत पहुँच र उल्लङ्घनबाट जोगाउने, व्यक्तिहरूलाई आफ्नो डाटामा पहुँच प्रदान गर्ने, र डाटा चुहावटको घटनामा सक्षम अधिकारीलाई सूचित गर्ने समावेश छ। यो विशेष गरी ग्राहक डाटा ह्यान्डल गर्ने व्यवसायहरूको लागि महत्वपूर्ण छ, जस्तै ई-वाणिज्य प्लेटफर्महरू, वित्तीय सेवाहरू, र स्वास्थ्य सेवा प्रदायकहरू। सम्पत्ति विरुद्धको कारोबार रोकथाम ऐन, २०६४ अन्तर्गत, निर्दिष्ट क्षेत्रहरूमा व्यवसायहरूले AML नीति र प्रक्रियाहरू स्थापना गर्नुपर्छ, जसमा ग्राहक परिशीलन, शंकास्पद कारोबार रिपोर्टिङ, अभिलेख राख्ने, र कर्मचारी प्रशिक्षण समावेश छ। नेपाल FATF ग्रेलिस्टमा रहेको हुँदा, AML अनुपालन व्यवसायहरूको लागि अझ महत्वपूर्ण भएको छ। अनुपालन गर्न असफल हुँदा गम्भीर दण्डहरू, जसमा जरिवाना र कैद समावेश छ, हुन सक्छ। सामान्य अनुपालन कमजोरीहरूमा समयमै विवरण दायर नगर्नु, परिवर्तन पछि दर्ता अद्यावधिक नगर्नु, श्रम कानूनको पालना नगर्नु, क्षेत्रीय इजाजतपत्र आवश्यकताहरू बेवास्ता गर्नु, र कमजोर अभिलेख राख्नु समावेश छ। नियमित अनुपालन समीक्षाले यी समस्याहरू पहिचान गर्न र समाधान गर्न मद्दत गर्दछ, जसले तपाईंको व्यवसायलाई सहज र कानूनी रूपमा सञ्चालन गर्न सुनिश्चित गर्दछ। कार्की एसोसिएट्सले व्यवसायहरूलाई जटिल नियामक परिदृश्य नेभिगेट गर्न र राम्रो स्थिति कायम राख्न मद्दत गर्न व्यापक अनुपालन सल्लाह सेवाहरू प्रदान गर्दछ।</p></div>
+</article>
+  </div>
+</main>
+
+
+<footer>
+    <div class="container">
+        <div class="footer-policy" id="footerPolicyLinks">
+            <a href="terms.html" data-key="terms">Terms of Use</a>
+            <a href="privacy.html" data-key="privacy">Privacy Policy</a>
+            <a href="cookie.html" data-key="cookie">Cookie Policy</a>
+        </div>
+        <div class="footer-copyright" id="footerCopyright">© 2026 Karki Associates Private Limited</div>
+    </div>
+</footer>
+
+<div id="cookieConsent" class="cookie-consent">
+    <div class="cookie-consent-inner">
+        <p>We use cookies to remember your language preference and improve your experience on our website. By continuing to use our site, you consent to the use of cookies. For more information, please see our <a href="cookie.html">Cookie Policy</a>.</p>
+        <button id="acceptCookies" class="cookie-accept">Accept</button>
+    </div>
+</div>
+
+<a href="#" class="scroll-top" id="scrollTopBtn" title="Back to top">↑</a>
+
+
+
+<script>
+(function () {
+  var hamburger = document.getElementById("hamburgerBtn");
+  var mobileMenu = document.getElementById("mobileSlideMenu");
+  if (hamburger && mobileMenu) {
+    hamburger.addEventListener("click", function () {
+      var open = mobileMenu.style.display === "flex";
+      mobileMenu.style.display = open ? "none" : "flex";
+      hamburger.classList.toggle("open", !open);
+    });
+  }
+  var labels = { home:["Home","गृहपृष्ठ"], about:["About","हाम्रोबारे"], advocate:["Advocate","अधिवक्ता"], services:["Services","सेवाहरू"], blog:["Blog","ब्लग"], contact:["Contact","सम्पर्क"] };
+  function applyLang(lang) {
+    var en = document.getElementById("en-content");
+    var np = document.getElementById("np-content");
+    if (en && np) { en.style.display = lang === "np" ? "none" : "block"; np.style.display = lang === "np" ? "block" : "none"; }
+    document.documentElement.lang = lang === "np" ? "ne" : "en";
+    document.querySelectorAll(".lang-switch").forEach(function (b) { b.textContent = lang === "np" ? "EN" : "ने"; });
+    document.querySelectorAll(".desktop-nav a[data-key], .mobile-slide-menu a[data-key]").forEach(function (el) {
+      var k = el.getAttribute("data-key"); if (labels[k]) el.textContent = labels[k][lang === "np" ? 1 : 0];
+    });
+    try { localStorage.setItem("ka_lang", lang); } catch (e) {}
+  }
+  var saved = "en"; try { saved = localStorage.getItem("ka_lang") || "en"; } catch (e) {}
+  applyLang(saved);
+  document.querySelectorAll(".lang-switch").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var en = document.getElementById("en-content");
+      var cur = en && en.style.display === "none" ? "np" : "en";
+      applyLang(cur === "np" ? "en" : "np");
+    });
+  });
+  var cookie = document.querySelector(".cookie-consent");
+  if (cookie) {
+    var accepted = false; try { accepted = localStorage.getItem("ka_cookie_ok") === "1"; } catch (e) {}
+    if (!accepted) cookie.classList.add("show");
+    var acceptBtn = cookie.querySelector(".cookie-accept");
+    if (acceptBtn) acceptBtn.addEventListener("click", function () { cookie.classList.remove("show"); try { localStorage.setItem("ka_cookie_ok", "1"); } catch (e) {} });
+  }
+  var navRow = document.getElementById("navRow");
+  var lastY = window.scrollY;
+  if (navRow) {
+    window.addEventListener("scroll", function () {
+      var y = window.scrollY;
+      if (y > lastY && y > 200) navRow.classList.add("hidden"); else navRow.classList.remove("hidden");
+      lastY = y;
+    }, { passive: true });
+  }
+  var st = document.querySelector(".scroll-top");
+  if (st) st.addEventListener("click", function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+})();
+</script>
+
+</body>
+</html>
